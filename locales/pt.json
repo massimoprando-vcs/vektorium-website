@@ -1,7 +1,7 @@
 {
   "version": 1,
   "locale": "pt",
-  "sourceHash": "b31f03c26ce6ca2b7141b141343f3eaf077b0f3f4a05bc5de5c95efdd00c4e12",
+  "sourceHash": "42124bdc9c27f55d6d4748bab26a18c00f5ff73a8f5c8887c452b30311876744",
   "translations": {
     "5f9e38a180b639a9": "Vektorium | Convergência de vanguarda em cibersegurança",
     "15be2e6d1f4b32d9": "Mantenha o seu conjunto de ferramentas de segurança. Acrescente defesa de vanguarda com Cypher Sentinel: 160 capacidades, 90 motores, 27 famílias de comandos. A sua autoridade. O seu controlo.",
@@ -2187,6 +2187,16 @@
     "9e090015ff6de42c": "<0>PHP: a Web em risco<1> (abre num novo separador)</1></0>",
     "6441b121c86b0366": "<0>178 organizações: o ataque à cadeia de abastecimento da Optimizely<1> (abre num novo separador)</1></0>",
     "aad4badcf3860de6": "<0>Google: a atividade maliciosa com agentes de IA ultrapassa um limiar significativo<1> (abre num novo separador)</1></0>",
-    "abbcf3afc5a92107": "<0>Microsoft: quase 1.100 vulnerabilidades de segurança<1> (abre num novo separador)</1></0>"
+    "abbcf3afc5a92107": "<0>Microsoft: quase 1.100 vulnerabilidades de segurança<1> (abre num novo separador)</1></0>",
+    "f65135f340b44fa1": "3 de dezembro de 2026",
+    "abd274a09bc74474": "<0>Será dono das suas chaves ou vai alugá-las?</0>",
+    "4a23b717bcc878b6": "A Vektorium sobre o risco criptográfico, a custódia de chaves, a transição para a criptografia pós-quântica e a capacidade de trocar de algoritmos quando os pressupostos falham.",
+    "8abc62542a419514": "Será dono das suas chaves ou vai alugá-las? | Análises da Vektorium",
+    "7e282acf12eed92b": "Será dono das suas chaves ou vai alugá-las?",
+    "6a4367339e593cff": "Vista geral da rede na demonstração do Cypher Sentinel que acompanha a publicação da Vektorium no LinkedIn de 3 de dezembro de 2026",
+    "5cdfb3fd17b6c98c": "Todas as fechaduras na Internet assentam num pressuposto:\nhá problemas matemáticos difíceis de resolver.\n\nTão difíceis que, sem a chave, desencriptar os dados leva mais tempo do que uma vida humana.\nEsse pressuposto acaba de ser posto à prova em 4 frentes.\n\n1) A matemática.\nA IA resolveu problemas a que os matemáticos se dedicaram durante décadas, entre eles a hipótese de Riemann, com certificados de prova verificados por computador.\nScott Aaronson, um dos principais especialistas em teoria da complexidade: «Alguns desses algoritmos vão quebrar criptossistemas atualmente em uso.» Está «praticamente certo» de que os laboratórios de IA têm resultados de criptografia ainda não publicados.\nNo domingo, Elon Musk acrescentou: «Já ouvi isto de algumas pessoas.»\nEm julho, a Anthropic mostrou numa publicação como a sua IA reduziu para metade a robustez da chave do HAWK, um candidato a esquema de assinatura pós-quântica. A matemática pós-quântica também não é definitiva.\n\n2) As chaves.\nNeste outono, não foi preciso recorrer a nova matemática para desencriptar dados.\nOito chaves intermédias de uma autoridade de certificação em que todos os principais navegadores confiam foram geradas de forma tão deficiente que podiam ser recuperadas a partir dos certificados. Uma delas era o número 4.\n\n3) Os gateways.\nOs dispositivos que desencriptam o tráfego remoto tornaram-se a porta de entrada. Os atacantes entraram pelos portais VPN da Check Point e apagaram o conteúdo dos servidores por trás deles.\nA encriptação resistiu. O ponto onde os dados são desencriptados, não.\n\n4) O relógio.\nO NIST definiu os prazos: RSA e curvas elípticas serão desaconselhados após 2030 e proibidos após 2035.\nQuem rouba hoje dados encriptados pode esperar até amanhã para os desencriptar.\nEsta semana, a NSA confirmou: os laboratórios de IA divulgaram descobertas que afetam alguns dos métodos criptográficos hoje em uso. A recomendação: transitar para a criptografia pós-quântica. Imediatamente.\n\nA encriptação falha de duas formas: a matemática é quebrada ou as chaves caem em mãos alheias.\nA primeira já começou. A segunda já é notícia.\nMas tudo se resume a uma pergunta:\nquem detém a chave e o que é que pode alterar quando a proteção falha?\n\nAlgoritmos substituíveis em infraestruturas inteiras, esquemas assentes em pressupostos diferentes combinados entre si e testes contínuos contra a melhor IA.\n\nO Cypher Sentinel foi concebido precisamente para isto.\n• Substituição de algoritmos sem reconstruir o sistema, por conceção.\n• Algoritmos pós-quânticos de uma família matemática diferente da do RSA.\n• Esquemas híbridos: combinação de métodos clássicos e pós-quânticos.\n• Encriptação homomórfica: processamento de dados sem os desencriptar.\n• Provas de conhecimento zero: verificar sem revelar.\n• Chaves e dados encriptados sob a sua custódia.\n\nSerá dono da sua defesa ou vai alugá-la?\nSerá dono das suas chaves ou vai alugá-las?\n\nConstruímos a resposta.\nvektorium.io\n\n#PostQuantum #Cryptography #SovereignSecurity #CyberSecurity #Vektorium #CypherSentinel",
+    "17dd9844c904597a": "Imagem partilhada pela Vektorium num comentário que acompanha a publicação original.",
+    "663522936b0e2270": "Esta referência foi fornecida pela Vektorium num comentário que acompanha a publicação no LinkedIn.",
+    "ca048142ba04ba5c": "<0>Declaração conjunta do ONCD, da NSA e da CISA sobre avanços na criptografia e na cibersegurança<1> (abre num novo separador)</1></0>"
   }
 }
